@@ -1,0 +1,92 @@
+<!-- Two Column Section -->
+        <!-- Add A password... -->
+        <div id="Add" class="container-fluid padding">
+            <div class="row padding">
+            <div class="col-lg-8 pr-0">
+                <h1 class="section-title"> Add A password...</h1>
+                <p class="h4">
+                    the add passwords section now has notes feature requested by you and other, followers of the app on reddit,
+                    you are most welcome to useit as part of your password inclusion method to hold extradata as part of 
+                    the existing id and platform info.
+                </p>
+                <p class="h4">
+                    in this section you can even generate password using Chat GPT for a more secure, 
+                    stronger and intelligent password generation process along side the usual method
+                </p>
+                
+                <br>
+                <!-- Download Button itch.io -->
+            <a target="_blank" href="https://reviewsamples.itch.io/upm-8-mobile" class=" m-5 btn btn-primary" width="250">Download on Itch</a>
+            <!-- Download Button On Gumroad -->
+            <a target="_blank" href="https://reviewsamples.itch.io/upm-8-mobile" class=" m-5 btn btn-primary" width="250">Download on Gumroad</a>
+            </div>
+            <div class="col-lg-4 pl-4">
+                    <img src="Images/add_password_and_notes_feature.png" class="img-fluid" >
+            </div>
+            </div>
+        </div>
+        <div class="mb-3"></div>
+        
+        <!-- Two Column Section -->
+        <!-- Edit password -->
+        <div id="Edit" class="container-fluid padding">
+	<div class="row padding">
+      <div class="col-lg-8 pr-0">
+        <h1 class="section-title"> Edit password</h1>
+		<p class="h4">
+			the edit password feature does exactly the opposit giving you extra 
+            opportunity to plan how to go about changing your login info and more
+		</p>
+		<p class="h4">
+            to keep hackers guessing you can change your password frequently and inteligently using
+            existing method or Chat GPT to generate a new password and make changes accordingly on the platform
+            you use frequently
+        </p>
+		<br>
+		<!-- Download Button itch.io -->
+            <a target="_blank" href="https://reviewsamples.itch.io/upm-8-mobile" class=" m-5 btn btn-primary" width="250">Download on Itch</a>
+            <!-- Download Button On Gumroad -->
+            <a target="_blank" href="https://reviewsamples.itch.io/upm-8-mobile" class=" m-5 btn btn-primary" width="250">Download on Gumroad</a>
+	  </div>
+	  <div class="col-lg-4 pl-4">
+            <img src="Images/edit_password.png" class="img-fluid" >
+	  </div>
+	</div>
+        </div>
+
+        <!--Spacing -->
+       <div class="mb-3"></div>      
+       
+
+        <!-- Two Column Section -->
+        <!-- Rewards Badges -->
+        <div id="Rewards" class="container-fluid padding">
+            <div class="row padding">
+            <div class="col-lg-8 pr-0">
+                <h1 class="section-title">Rewards Badges</h1>
+                <p class="h4">
+                    as part of your dedication to using the app UPM gives rewards badges for completing 
+                    a listed set of milestones, think of it as way of saying thank you to you the user for considering
+                    to use the app for managing and protecting your data, these and many other features are
+                    being researched and only being added with your approval, to join the movement you will
+                    find UPM content being posted on reddit : 
+                    <a target="_blank" href="https://www.reddit.com/r/ProductivityApps/">r/ProductivityApps</a>  
+                    group thats where im most active with content related to this app and you can too by joining along.
+                </p>
+                <p class="h4">
+                   Thanks and give the app a try today more features included.
+                   <a href="#Top">Back to Top...</a>
+                </p>
+               
+                <br>
+                <!-- Download Button itch.io -->
+            <a target="_blank" href="https://reviewsamples.itch.io/upm-8-mobile" class=" m-5 btn btn-primary" width="250">Download on Itch</a>
+            <!-- Download Button On Gumroad -->
+            <a target="_blank" href="https://reviewsamples.itch.io/upm-8-mobile" class=" m-5 btn btn-primary" width="250">Download on Gumroad</a>
+            </div>
+            <div class="col-lg-4 pl-4 ">
+                    <img src="Images/rewards_section.png" class="img-fluid" >
+            </div>
+            </div>
+        </div> 
+         
