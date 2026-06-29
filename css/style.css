@@ -1,3 +1,24 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
 .header {
   display: flex;
   justify-content: space-between;
@@ -5,7 +26,7 @@
   padding-block: 16px;
 }
 
-@media (width >= 50.625em) {
+@media (min-width: 50.625em) {
   .header {
     padding-block: 24px;
   }
@@ -47,7 +68,8 @@
   flex-direction: column;
   align-items: center; /* horizontal centering */
   justify-content: flex-start;
-  width: 1100px;       /* desktop fixed width like Framer example */
+  width: 100%;
+  max-width: 1100px;   /* desktop width like Framer example */
   margin: 0 auto;
   box-sizing: border-box;
 }
@@ -61,14 +83,14 @@
 
 /* medium screens */
 @media (min-width: 810px) and (max-width: 1199px) {
-  .site-wrapper { width: 810px; }
+  .site-wrapper { max-width: 810px; }
   .site-inner { max-width: 810px; padding: 0 1.5rem; }
 }
 
 /* small screens */
 @media (max-width: 800px) {
-  .site-wrapper { width: 390px; }
-  .site-inner { max-width: 390px; padding: 0 1rem; }
+  .site-wrapper { max-width: 100%; }
+  .site-inner { max-width: 100%; padding: 0 1rem; }
 }
 
 /* welcome section images */
@@ -145,6 +167,8 @@
     font-weight: 500;      
     border: none;
     border-radius: 10rem;
+    margin: 0.35rem 0.25rem;
+    white-space: normal;
 }
 
 .round-button{
@@ -183,3 +207,192 @@
     max-width: 1140px;
   }
 }*/
+/* Mobile device compatibility: iPhone SE/XR/12 Pro/14 Pro Max and modern Android. */
+@media (max-width: 767.98px) {
+  body.px-4,
+  body.px-md-5 {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+
+  .site-inner {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .container-fluid {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .row {
+    margin-left: -0.5rem;
+    margin-right: -0.5rem;
+  }
+
+  .row > [class*="col-"] {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .navbar {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .navbar .container-fluid {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .navbar-collapse {
+    width: 100%;
+    padding: 0.75rem 0;
+  }
+
+  .navbar-nav {
+    align-items: flex-start;
+  }
+
+  .nav-link {
+    padding-left: 0;
+    padding-right: 0;
+    font-size: 1rem;
+  }
+
+  .welcome {
+    padding-right: 0 !important;
+  }
+
+  .padding {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.7rem, 8vw, 2.05rem);
+    line-height: 1.15;
+    overflow-wrap: break-word;
+  }
+
+  .h4,
+  h4 {
+    font-size: 1.05rem;
+    line-height: 1.45;
+  }
+
+  .btn-xl {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    width: 100%;
+    min-height: 48px;
+    padding: 0.85rem 1rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+  }
+
+  .btn-xl img {
+    flex: 0 0 auto;
+  }
+
+  .three-cols img {
+    max-width: min(100%, 320px);
+  }
+
+  #Login .row,
+  #Home .row,
+  #hi .row {
+    align-items: center;
+  }
+
+  #Login [class*="col-lg-"],
+  #Home [class*="col-lg-"],
+  #hi [class*="col-lg-"] {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+
+  #Login .col-lg-4,
+  #Home .col-lg-4,
+  #hi .col-lg-4 {
+    margin-top: 1rem;
+    text-align: center;
+  }
+
+  #Login .col-lg-4 img,
+  #Home .col-lg-4 img,
+  #hi .col-lg-4 img {
+    max-width: min(100%, 330px);
+  }
+
+  .social .row > .col-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+  }
+
+  .social .ml-4,
+  .social .pl-2,
+  .social .mt-4 {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .social img {
+    max-width: min(70%, 180px);
+  }
+
+  footer p {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 374.98px) {
+  body.px-4,
+  body.px-md-5 {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+
+  .container-fluid {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .navbar-brand img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .h4,
+  h4 {
+    font-size: 1rem;
+  }
+
+  .btn-xl {
+    font-size: 0.9rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  body.px-md-5 {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .btn-xl {
+    padding: 1rem 1.5rem;
+  }
+}
